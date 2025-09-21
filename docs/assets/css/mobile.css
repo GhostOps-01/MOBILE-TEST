@@ -14,8 +14,14 @@
 
   /* Hide desktop navigation on mobile */
   header .nav,
-  header .wrap.nav {
+  header .wrap.nav,
+  header nav[aria-label="Primary"] {
     display: none !important;
+  }
+
+  /* Ensure mobile nav is visible */
+  header.mobile-ready .mobile-nav {
+    display: flex !important;
   }
 
   /* Show mobile navigation */
@@ -27,6 +33,7 @@
     position: relative;
     max-width: 1180px;
     margin: 0 auto;
+    width: 100%;
   }
 
   /* Mobile logo - smaller and left aligned */
