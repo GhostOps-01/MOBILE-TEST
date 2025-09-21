@@ -37,15 +37,22 @@ class MobileUI {
     const header = document.querySelector('header');
     if (!header || header.classList.contains('mobile-ready')) return;
 
-    // Convert existing nav to mobile nav
-    const existingNav = header.querySelector('.nav');
+    // Find the existing nav element
+    const existingNav = header.querySelector('.nav, .wrap.nav');
     if (!existingNav) return;
 
-    // Create mobile nav structure
+    // Get the current logo
+    const existingLogo = existingNav.querySelector('img');
+    const logoSrc = existingLogo ? existingLogo.src : 'assets/img/testghost_alt_nav_logo.png';
+
+    // Hide the existing nav content on mobile
+    existingNav.style.display = 'none';
+
+    // Create mobile nav structure and append to header
     const mobileNavHTML = `
       <div class="mobile-nav">
         <a href="index.html" aria-label="TestGhost">
-          <img src="assets/img/testghost_alt_nav_logo.png" alt="TestGhost" class="mobile-logo">
+          <img src="${logoSrc}" alt="TestGhost" class="mobile-logo">
         </a>
         <button class="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
           <span class="hamburger-line"></span>
@@ -69,7 +76,7 @@ class MobileUI {
       </nav>
     `;
 
-    header.innerHTML = mobileNavHTML;
+    header.insertAdjacentHTML('beforeend', mobileNavHTML);
     header.classList.add('mobile-ready');
 
     // Setup event listeners
