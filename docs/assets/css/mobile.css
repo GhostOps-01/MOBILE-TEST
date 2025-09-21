@@ -36,11 +36,53 @@
     width: 100%;
   }
 
-  /* Mobile logo - smaller and left aligned */
-  .mobile-logo {
-    height: 32px !important;
-    width: auto;
-    filter: drop-shadow(0 0 8px rgba(183, 255, 90, 0.4));
+  /* Alternative: Simple CSS-only mobile nav approach */
+  header .wrap.nav {
+    position: relative;
+  }
+
+  header .wrap.nav::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 20px;
+    background: 
+      linear-gradient(to right, #b7ff5a 0%, #b7ff5a 100%) 0px 2px / 100% 3px no-repeat,
+      linear-gradient(to right, #b7ff5a 0%, #b7ff5a 100%) 0px 9px / 100% 3px no-repeat,
+      linear-gradient(to right, #b7ff5a 0%, #b7ff5a 100%) 0px 16px / 100% 3px no-repeat;
+    cursor: pointer;
+    z-index: 1001;
+    box-shadow: 
+      0 2px 8px rgba(183, 255, 90, 0.3),
+      0 9px 8px rgba(183, 255, 90, 0.3),
+      0 16px 8px rgba(183, 255, 90, 0.3);
+  }
+
+  header .wrap.nav ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: rgba(7, 11, 11, 0.98);
+    backdrop-filter: blur(30px) saturate(180%);
+    border-left: 1px solid rgba(183, 255, 90, 0.3);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+    transition: right 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    z-index: 999;
+    padding: 80px 30px 40px;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0;
+    list-style: none;
+  }
+
+  header .wrap.nav:hover ul,
+  header .wrap.nav:focus-within ul {
+    right: 0;
   }
 
   /* Hamburger Menu Button */
