@@ -12,25 +12,21 @@
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
   }
 
+  /* Hide desktop navigation on mobile */
+  header .nav,
+  header .wrap.nav {
+    display: none !important;
+  }
+
+  /* Show mobile navigation */
   .mobile-nav {
     display: flex !important;
     align-items: center;
     justify-content: space-between;
     padding: 12px 20px;
     position: relative;
-  }
-
-  /* Mobile logo - smaller and left aligned */
-  .mobile-logo {
-    height: 32px !important;
-    width: auto;
-    filter: drop-shadow(0 0 8px rgba(183, 255, 90, 0.4));
-  }
-
-  /* Hide desktop nav */
-  .nav ul,
-  .nav nav {
-    display: none !important;
+    max-width: 1180px;
+    margin: 0 auto;
   }
 
   /* Hamburger Menu Button */
