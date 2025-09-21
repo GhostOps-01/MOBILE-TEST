@@ -10,6 +10,8 @@
   <!-- Core styles -->
   <link rel="stylesheet" href="assets/css/style.css?v=2" />
   <link rel="stylesheet" href="assets/css/_ghost.css?v=2" />
+  <!-- Mobile-specific styles -->
+  <link rel="stylesheet" href="assets/css/mobile.css?v=1" />
   
   <!-- Contact page specific styles -->
   <style>
@@ -647,7 +649,7 @@
           });
 
           if (res.ok) {
-            this.showNotification('Message sent! We’ll reply fast.', 'success');
+            this.showNotification('Message sent! We'll reply fast.', 'success');
             this.form.reset();
             inputs.forEach(i => { i.classList.remove('success','error'); this.clearErrors(i); });
           } else {
@@ -762,5 +764,7 @@
       formSection.style.background = 'var(--glass-bg)';
     });
   </script>
+  <!-- Mobile functionality -->
+  <script defer src="assets/js/mobile.js?v=1"></script>
 </body>
 </html>
