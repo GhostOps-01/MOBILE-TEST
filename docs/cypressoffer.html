@@ -10,6 +10,8 @@
   <!-- Keep your global bundles -->
   <link rel="stylesheet" href="assets/css/style.css?v=5" />
   <link rel="stylesheet" href="assets/css/_ghost.css?v=5" />
+  <!-- Mobile-specific styles -->
+  <link rel="stylesheet" href="assets/css/mobile.css?v=1" />
 
   <!-- Page-local styles -->
   <style>
@@ -139,11 +141,11 @@
     </div>
   </section>
 
-  <!-- ============== WHAT’S INCLUDED ============== -->
+  <!-- ============== WHAT'S INCLUDED ============== -->
   <section class="section">
     <div class="wrap">
       <div class="panel glow" style="background:var(--panel-2)">
-        <h2>WHAT’S INCLUDED — $2,500 FLAT</h2>
+        <h2>WHAT'S INCLUDED — $2,500 FLAT</h2>
         <ul>
           <li>25 production-ready Cypress tests (critical user journeys)</li>
           <li>3-day turnaround</li>
@@ -164,7 +166,7 @@
       </div>
       <div class="panel glow">
         <h3>Fast, clear signal</h3>
-        <p class="muted">Selectors that don’t crumble, stable fixtures, and clean reporting so failures mean something.</p>
+        <p class="muted">Selectors that don't crumble, stable fixtures, and clean reporting so failures mean something.</p>
       </div>
       <div class="panel glow">
         <h3>Extendable</h3>
@@ -202,9 +204,9 @@
       <h2 style="margin-bottom:14px">Questions</h2>
 
       <details>
-        <summary><span>What if we don’t use Cypress?</span></summary>
+        <summary><span>What if we don't use Cypress?</span></summary>
         <p>
-          This package is optimized for Cypress to guarantee the 3-day turnaround. If you’re on Playwright,
+          This package is optimized for Cypress to guarantee the 3-day turnaround. If you're on Playwright,
           we can quote a parallel package or translate patterns—same stability principles, different runner.
         </p>
       </details>
@@ -279,5 +281,7 @@
 
 
   <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+  <!-- Mobile functionality -->
+  <script defer src="assets/js/mobile.js?v=1"></script>
 </body>
 </html>
