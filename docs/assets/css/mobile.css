@@ -29,6 +29,13 @@
     margin: 0 auto;
   }
 
+  /* Mobile logo - smaller and left aligned */
+  .mobile-logo {
+    height: 32px !important;
+    width: auto;
+    filter: drop-shadow(0 0 8px rgba(183, 255, 90, 0.4));
+  }
+
   /* Hamburger Menu Button */
   .hamburger-btn {
     display: flex !important;
